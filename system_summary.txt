@@ -1,0 +1,15 @@
+Smart Water Tank Monitoring System Summary
+=========================================
+
+Total Records Analyzed: 15
+Average Water Level: 60.33%
+Minimum Water Level: 18.00%
+Maximum Water Level: 97.00%
+Motor ON Decisions: 2
+Motor OFF Decisions: 3
+Alert Events: 1
+
+Main Automation Rule:
+- Turn motor ON when water level is 25% or lower.
+- Turn motor OFF when water level is 85% or higher.
+- Trigger alerts for critical empty, overflow risk, and dry-run risk.
